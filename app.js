@@ -21,6 +21,11 @@ const FOODS = [
     3
   ],
   [
+    "Karrý",
+    "Home Cooking",       
+    3
+  ],
+  [
     "Ramen",
     "Home Cooking",
     4
